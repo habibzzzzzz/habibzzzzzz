@@ -1,0 +1,36 @@
+name: Generate Pac-Man Contribution Graph
+
+on:
+  schedule:
+    # Jalan otomatis setiap hari pukul 00:00 UTC (07:00 WIB)
+    - cron: "0 0 * * *"
+  # Agar bisa dijalankan manual kapan saja lewat tab Actions
+  workflow_dispatch:
+  # Jalan otomatis setiap ada push ke branch main
+  push:
+    branches:
+      - main
+
+jobs:
+  generate:
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate Pac-Man SVG
+        uses: abozanona/pacman-contribution-graph@main
+        with:
+          github_user_name: ${{ github.repository_owner }}
+
+      - name: Push Pac-Man SVG to output branch
+        uses: crazy-max/ghaction-github-pages@v3.1.0
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
