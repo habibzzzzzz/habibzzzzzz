@@ -60,13 +60,13 @@ Hello world! I'm **Habibzzz**, a developer passionate about building clean, usef
 
 <div align="center">
   <img height="165" src="https://streak-stats.demolab.com?user=habibzzzzzz&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=habibzzzzzz&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=habibzzzzzz&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </div>
 
 <br />
 
 <div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=habibzzzzzz&theme=tokyo-night&hide_border=true&area=true" alt="Activity Graph" />
+  <img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=habibzzzzzz&theme=tokyo-night&hide_border=true&area=true" alt="Activity Graph" />
 </div>
 
 ---
